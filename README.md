@@ -92,6 +92,7 @@
 - [FIDES: Flow Integrity Deterministic Enforcement System in Agent Framework](https://devblogs.microsoft.com/agent-framework/fides/) - Introducing FIDES, an information-flow control middleware that labels content with integrity and confidentiality labels to deterministically enforce policies and protect against prompt injection attacks.
 - [Agent Loops, Workflows, and Harnesses: The Layered SDK Powering Microsoft Agent Framework](https://commandline.microsoft.com/agent-framework-layered-sdk-loops-workflows-harnesses/) - Explains how Microsoft Agent Framework's layered SDK is organized around agent loops, workflows, and harnesses to move from a prompt to a production-ready agent.
 - [The Microsoft Agent Framework Harness is now released](https://devblogs.microsoft.com/agent-framework/the-microsoft-agent-framework-harness-is-now-released/) - Announcing the stable, batteries-included agent harness for Python and .NET that wraps a chat client with a complete agentic pipeline including function invocation, planning, memory, compaction, tool approvals, web search, and telemetry.
+- [Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework](https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/) - Explains the Durable Extension's GA architecture for .NET and Python, including execution state, history retention, rolling upgrades, and observability.
 
 ## Tutorials
 
