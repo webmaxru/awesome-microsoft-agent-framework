@@ -132,6 +132,7 @@
 
 - [PrivyDoc](https://github.com/ShivamGoyal03/PrivyDoc) - Local document intelligence tool powered by Foundry Local for secure, on-device document analysis.
 - [AICalcX](https://github.com/ShivamGoyal03/AICalcX) - Real-time AI project cost estimation combining live Azure pricing, human resources, and autonomous agents for accurate enterprise TCO.
+- [Streaming an agent handover](https://gist.github.com/robertkeus/a94806ee33449d035f495ca47169ad98) - Use an asynchronous Chat Completions client with GreenPT and test both streamed and complete responses offline.
 
 ## Tools & Frameworks
 
